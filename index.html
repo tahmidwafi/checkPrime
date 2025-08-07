@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime number detector</title>
+    <style>
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-color: rgb(0, 18, 28);
+        }
+        #container{
+            padding: 40px;
+            background-color: rgb(1, 38, 58);
+        }
+        input{
+            width: 220px;
+            height: 20px;
+            padding: 14px;
+            padding-left: 24px;
+            border: none;
+            font-size: 20px;
+            border-top-left-radius: 50px;
+            border-bottom-left-radius: 50px;
+        }
+        button{
+            width: 80px;
+            height: 48px;
+            border: none;
+            color: wheat;
+            font-size: 15px;
+            font-weight: bold;
+            background-color: black;
+            border-top-right-radius: 50px;
+            border-bottom-right-radius: 50px;
+        }
+    </style>
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+</head>
+<body>
+    <div id="container">
+        <span style="font-size: 30px; font-weight: bold; color: rgb(175, 142, 237);">Prime Number Detector</span>
+        <div style="display: flex; margin-top: 10px;">
+            <input type="number" id="no">
+            <button id="btn" onclick="primeNumberDetector()">Click</button>
+        </div>
+        <p id="text" style="color: wheat;"></p>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
