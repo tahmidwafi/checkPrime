@@ -41,14 +41,14 @@ function primeNumberDetector() {
     const newValue = textValue/2
 
     if (textValue==1) {
-        return "It is not s prime number"
+        return "It is not a prime number."
     } else if (textValue==2) {
         return "It is a prime number."
     } else if (textValue==0 || textValue<0) {
         return "Please enter a positive integer."
     } else if (textValue>2) {
         function primeNumberChecker(num) {
-            for (let x = 2; x < newValue; x++) {
+            for (let x = 2; x <= newValue; x++) {
                 if (textValue%x==0) {
                     return "It is not a prime number."
                 }
@@ -66,3 +66,4 @@ btn.addEventListener("click", () => {
     document.getElementById("text").textContent = result;
     console.log(result)
 });
+
